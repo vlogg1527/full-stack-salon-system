@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-node/
+.wrangler/
+.cloudflare/
+.zcode-site/
+.dev.vars
+*.log
+.DS_Store
+worker-configuration.d.ts
+
+# ไอคอน PWA — สร้างอัตโนมัติด้วย scripts/gen-icons.mjs (prebuild/predev)
+public/icons/
+public/favicon.png
